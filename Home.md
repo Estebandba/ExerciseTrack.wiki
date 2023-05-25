@@ -1,4 +1,4 @@
-![Code](https://unsplash.com/photos/cvBBO4PzWPg)
+![Code](https://images.unsplash.com/photo-1516259762381-22954d7d3ad2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2978&h=500&q=80)
 
 # Test TypeScript KB
 This is a test for a knowledge base POC for TypeScript documentation.
