@@ -2,7 +2,7 @@
 
 # Test TypeScript KB
 This is a test for a knowledge base POC for TypeScript documentation.
-```
+``` ts
 interface Point {
   x: number;
   y: number;
